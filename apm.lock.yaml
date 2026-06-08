@@ -1,0 +1,8 @@
+lockfile_version: '1'
+generated_at: '2026-06-08T14:56:19.525849+00:00'
+dependencies: []
+local_deployed_files:
+- .agents/skills/pr-description3
+- .github/agents/team-reviewer.agent.md
+local_deployed_file_hashes:
+  .github/agents/team-reviewer.agent.md: sha256:fd4c01d239e88f78b28cda3e5701b0bd6fde7f6515fae51084fd0ef5dd4cf5c2
